@@ -1,8 +1,27 @@
 html,
 body {
-    width: 100%;
-    height: 100%;
     font-family: "Poppins", sans-serif;
     font-weight: 400;
     font-style: normal;
+}
+
+.hero-bg-holder {
+    background-image: url('assets/images/hero/hero-bg.png');
+    position: absolute;
+    width: 100%;
+    min-height: 100%;
+    top: 0;
+    right: 0;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    will-change: transform, opacity, filter;
+    backface-visibility: hidden;
+    background-repeat: no-repeat;
+    z-index: 0;
+}
+
+.py-8 {
+    padding-top: 7.5rem !important;
+    padding-bottom: 7.5rem !important;
 }
