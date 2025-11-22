@@ -752,6 +752,16 @@
             <!-- Footer section 2 end -->
         </footer>
     </main>
+
+    <script>
+        (() => {
+            const navbar = document.getElementsByClassName('navbar')[0];
+            window.addEventListener('scroll', function () {
+                if (window.scrollY) navbar.classList.add('bg-light', 'shadow-sm');
+                else navbar.classList.remove('bg-light', 'shadow-sm');
+            });
+        })();
+    </script>
 </body>
 
 </html>
